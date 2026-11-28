@@ -95,7 +95,7 @@ const i18n = {
         "help.bug.desc": "Segnalaci bug, informazioni errate o disservizi: ci aiuti a migliorare l'app per tutti i pendolari.",
         "help.bug.btn": "Segnala un problema",
         "help.info.title": "Hai trovato un'informazione errata?",
-        "help.info.desc": "Segnalaci cosa non va, attraverso il nostro centro assistenza per segnalare informazioni sbagliate.",
+        "help.info.desc": "Segnalaci cosa non va, attraverso il nostro centro assistenza per evitare che ciò si ripeta.",
         "help.info.btn": "Segnala un'informazione errata",
 
         "support.title": "Supportaci.",
@@ -206,7 +206,7 @@ const i18n = {
         "help.bug.desc": "Report bugs, incorrect information or service issues. You're helping us improve the app for all commuters.",
         "help.bug.btn": "Report a problem",
         "help.info.title": "Have you spotted any incorrect information?",
-        "help.info.desc": "Let us know what’s wrong via our help centre for reporting incorrect information.",
+        "help.info.desc": "Let us know what’s wrong via our customer service centre so that we can prevent this from happening again.",
         "help.info.btn": "Report incorrect information",
 
         "support.title": "Support us.",
