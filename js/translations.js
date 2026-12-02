@@ -100,8 +100,8 @@ const i18n = {
 
         "support.title": "Supportaci.",
         "support.subtitle": "Aiuta lo sviluppo di LavoraMi con qualche euro al mese.",
-        "support.patreon.desc": "Puoi effettuare una donazione attraverso il nostro Patreon, sottoscrivendoti ad un abbonamento da pochi euro al mese.",
-        "support.patreon.btn": "Abbonati al Patreon",
+        "support.kofi.desc": "Puoi effettuare una donazione attraverso il nostro Ko-Fi, inviandoci un caffè per sostenerci!",
+        "support.kofi.btn": "Ko-Fi",
         "support.coffee.desc": "Regalaci un caffè al mese per mantenere LavoraMi priva di abbonamenti e gratis per tutti!",
 
         "footer.tagline": "Aggiornati, Sempre.",
@@ -211,8 +211,8 @@ const i18n = {
 
         "support.title": "Support us.",
         "support.subtitle": "Support LavoraMi's development with a few euros a month.",
-        "support.patreon.desc": "You can make a donation through our Patreon by subscribing to a plan for just a few euros a month.",
-        "support.patreon.btn": "Subscribe on Patreon",
+        "support.kofi.desc": "You can make a donation through our Ko-Fi page by and gift to us a coffe!",
+        "support.kofi.btn": "Ko-Fi",
         "support.coffee.desc": "Treat us to a coffee each month to help keep LavoraMi subscription-free and free for everyone!",
 
         "footer.tagline": "Updated, Always.",
