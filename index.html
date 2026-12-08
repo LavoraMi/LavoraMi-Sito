@@ -943,6 +943,26 @@
             generaQR();
 
             document.getElementById('theme-toggle').addEventListener('click', function () {setTimeout(generaQR, 50);});
+
+            const wrapSection = document.getElementById('wrapped');
+            const wrapIcons = wrapSection.querySelectorAll('.wrap-icon');
+            const speed = [0.15, -0.15, 0.2, -0.3];
+
+            function parallaxWrap() {
+                const sectionTop = wrapSection.getBoundingClientRect().top;
+
+                wrapIcons.forEach((icon, i) => {
+                    const distanza = sectionTop + icon.offsetTop + icon.offsetHeight / 2 - window.innerHeight / 2;
+                    icon.style.transform = `translate3d(0, ${distanza * speed[i]}px, 0)`;
+                });
+            }
+
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                window.addEventListener('scroll', parallaxWrap, { passive: true });
+                window.addEventListener('resize', parallaxWrap);
+                window.addEventListener('load', parallaxWrap);
+                parallaxWrap();
+            }
         </script>
         <script src="https://lavorami.statuspage.io/embed/script.js"></script>
         <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="d8671f03-dd54-4364-93b3-38a10878e903" data-blockingmode="auto" type="text/javascript"></script>
