@@ -901,6 +901,8 @@
         <script src="js/main.js"></script>
         <script src="js/translations.js"></script>
         <script>
+            //*LENIS IMPORT
+            ///This section of the code is only for third party scripts
             const lenis = new Lenis({ autoRaf: true });
             const backToTop = document.getElementById('backToTop');
 
@@ -913,6 +915,8 @@
 
             backToTop.addEventListener('click', () => {lenis.scrollTo(0, { duration: 1.5 });});
             
+            //*QRCODE GENERATION
+            ///This code generates QRCodes for App Store and Play Store links.
             function generaQR() {
                 var isDark = !document.body.classList.contains('light-mode');
                 var colorDark  = isDark ? '#ffffff' : '#000000';
@@ -944,6 +948,8 @@
 
             document.getElementById('theme-toggle').addEventListener('click', function () {setTimeout(generaQR, 50);});
 
+            //*WRAPPED PARALLAX
+            ///In this section of the code, we create a "parallax" effect for Wrap icons
             const wrapSection = document.getElementById('wrapped');
             const wrapIcons = wrapSection.querySelectorAll('.wrap-icon');
             const speed = [0.15, -0.15, 0.2, -0.3];
