@@ -108,7 +108,22 @@ const i18n = {
         "footer.privacy": "Privacy Policy",
         "footer.terms": "Termini di Servizio",
         "footer.status": "Stato dei Server",
-        "footer.copyright": "© 2026 LavoraMi Project. Tutti i diritti riservati."
+        "footer.copyright": "© 2026 LavoraMi Project. Tutti i diritti riservati.",
+
+        "wrapped.desc": "Guarda il Wrapped di LavoraMi. Finisce il giorno <b>20 Dicembre alle ore 10:00 </b> (UTC+1).",
+        "wrapped.watchBtn": "Guarda il Wrapped",
+        "wrapped.days": "Giorni",
+        "wrapped.hours": "Ore",
+        "wrapped.minutes": "Minuti",
+        "wrapped.seconds": "Secondi",
+        "wrapped.wrappedTroubleshootTitle": "Non vedi il Wrapped?",
+        "wrapped.wrappedTroubleshootDesc": "Ecco dei consigli per risolvere il problema.",
+        "wrapped.updateLavoramiTitle": "Aggiorna LavoraMi",
+        "wrapped.updateLavoramiDesc": "Aggiorna LavoraMi dallo store del tuo telefono. L'ultima versione disponibile per Android è la 2.12.1, invece per iOS è 2.12.2. Per controllare se l'app è aggiornata, vai su <b>Impostazioni</b> > <b>Versione</b>.",
+        "wrapped.reloadHomeTitle": "Ricarica la Home",
+        "wrapped.reloadHomeDesc": "Nella pagina <b>Home</b>, trascina verso il basso per ricaricare la pagina. Se non funziona, clicca sull'icona di \"Ricarica\" in alto a destra.",
+        "wrapped.openSettingsTitle": "Apri le Impostazioni",
+        "wrapped.openSettingsDesc": "Potresti aver chiuso per sbaglio il Wrapped. Vai nelle <b>Impostazioni</b> per recuperarlo!"
     },
     en: {
         "nav.features": "Features",
@@ -219,7 +234,22 @@ const i18n = {
         "footer.privacy": "Privacy Policy",
         "footer.terms": "Terms of Service",
         "footer.status": "Server Status",
-        "footer.copyright": "© 2026 LavoraMi Project. All rights reserved."
+        "footer.copyright": "© 2026 LavoraMi Project. All rights reserved.",
+
+        "wrapped.desc": "Watch the LavoraMi Wrapped. Ends <b>20 December at 10.00 </b> (UTC+1).",
+        "wrapped.watchBtn": "Watch the Wrapped",
+        "wrapped.days": "Days",
+        "wrapped.hours": "Hours",
+        "wrapped.minutes": "Minutes",
+        "wrapped.seconds": "Seconds",
+        "wrapped.wrappedTroubleshootTitle": "Can't see Wrapped?",
+        "wrapped.wrappedTroubleshootDesc": "Here are a few tips to help solve the problem.",
+        "wrapped.updateLavoramiTitle": "Update LavoraMi",
+        "wrapped.updateLavoramiDesc": "Update LavoraMi from your phone's app store. The latest version available for Android is 2.12.1, while the latest version for iOS is 2.12.2. To check whether the app is up to date, go to <b>Settings</b> > <b>Version</b>.",
+        "wrapped.reloadHomeTitle": "Refresh the Home page",
+        "wrapped.reloadHomeDesc": "On the <b>Home</b> page, swipe down to refresh it. If that doesn't work, tap the \"Refresh\" icon in the top-right corner.",
+        "wrapped.openSettingsTitle": "Open Settings",
+        "wrapped.openSettingsDesc": "You may have closed Wrapped by mistake. Go to <b>Settings</b> to get it back!"
     }
 };
 
