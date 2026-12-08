@@ -138,6 +138,69 @@
                     <div class="col-lg-8 mx-auto">
                         <h2 class="section-title display-6">Wrapped' 26</h2>
                         <p class="text-white">Guarda il Wrapped di LavoraMi. Finisce il giorno <b>20 Dicembre alle ore 10:00 </b> (UTC+1).</p>
+                        <div class="flip-countdown my-4" id="wrappedCountdown" aria-label="Tempo rimanente alla fine del Wrapped">
+                            <div class="flip-unit">
+                                <div class="flip-digits">
+                                    <div class="flip-card" data-unit="days-0">
+                                        <div class="top"><span>0</span></div>
+                                        <div class="bottom"><span>0</span></div>
+                                    </div>
+                                    <div class="flip-card" data-unit="days-1">
+                                        <div class="top"><span>0</span></div>
+                                        <div class="bottom"><span>0</span></div>
+                                    </div>
+                                </div>
+                                <span class="flip-label">Giorni</span>
+                            </div>
+
+                            <div class="flip-separator">:</div>
+
+                            <div class="flip-unit">
+                                <div class="flip-digits">
+                                    <div class="flip-card" data-unit="hours-0">
+                                        <div class="top"><span>0</span></div>
+                                        <div class="bottom"><span>0</span></div>
+                                    </div>
+                                    <div class="flip-card" data-unit="hours-1">
+                                        <div class="top"><span>0</span></div>
+                                        <div class="bottom"><span>0</span></div>
+                                    </div>
+                                </div>
+                                <span class="flip-label">Ore</span>
+                            </div>
+
+                            <div class="flip-separator">:</div>
+
+                            <div class="flip-unit">
+                                <div class="flip-digits">
+                                    <div class="flip-card" data-unit="minutes-0">
+                                        <div class="top"><span>0</span></div>
+                                        <div class="bottom"><span>0</span></div>
+                                    </div>
+                                    <div class="flip-card" data-unit="minutes-1">
+                                        <div class="top"><span>0</span></div>
+                                        <div class="bottom"><span>0</span></div>
+                                    </div>
+                                </div>
+                                <span class="flip-label">Minuti</span>
+                            </div>
+
+                            <div class="flip-separator">:</div>
+
+                            <div class="flip-unit">
+                                <div class="flip-digits">
+                                    <div class="flip-card" data-unit="seconds-0">
+                                        <div class="top"><span>0</span></div>
+                                        <div class="bottom"><span>0</span></div>
+                                    </div>
+                                    <div class="flip-card" data-unit="seconds-1">
+                                        <div class="top"><span>0</span></div>
+                                        <div class="bottom"><span>0</span></div>
+                                    </div>
+                                </div>
+                                <span class="flip-label">Secondi</span>
+                            </div>
+                        </div>
                     </div>
                     <div class="col-lg-10 mx-auto">
                         <video id="mainVideo" class="gif d-block w-100 h-auto" style="border-radius: 10px;" muted loop autoplay playsinline>
@@ -969,6 +1032,77 @@
                 window.addEventListener('load', parallaxWrap);
                 parallaxWrap();
             }
+
+            //*COUNTDOWN
+            ///This section of the code is for the countdown element
+            (function () {
+                const targetDate = new Date('2026-12-20T10:00:00+01:00').getTime();
+
+                function flipDigit(card, newVal) {
+                    const topSpan = card.querySelector('.top span');
+                    const bottomSpan = card.querySelector('.bottom span');
+                    const currentVal = topSpan.textContent;
+
+                    if (currentVal === newVal) return;
+
+                    // Rimuove eventuali animazioni precedenti non ancora concluse
+                    card.querySelectorAll('.flap-top, .flap-bottom').forEach(el => el.remove());
+
+                    const flapTop = document.createElement('div');
+                    flapTop.className = 'flap-top';
+                    flapTop.innerHTML = `<span>${currentVal}</span>`;
+
+                    const flapBottom = document.createElement('div');
+                    flapBottom.className = 'flap-bottom';
+                    flapBottom.innerHTML = `<span>${newVal}</span>`;
+
+                    topSpan.textContent = newVal;
+
+                    card.appendChild(flapTop);
+                    card.appendChild(flapBottom);
+
+                    flapBottom.addEventListener('animationend', () => {
+                        bottomSpan.textContent = newVal;
+                        flapTop.remove();
+                        flapBottom.remove();
+                    }, { once: true });
+                }
+
+                function updateCountdown(isInitial = false) {
+                    const now = Date.now();
+                    const diff = Math.max(0, targetDate - now);
+
+                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+                    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+                    const seconds = Math.floor((diff / 1000) % 60);
+
+                    const values = {
+                        days: String(days).padStart(2, '0'),
+                        hours: String(hours).padStart(2, '0'),
+                        minutes: String(minutes).padStart(2, '0'),
+                        seconds: String(seconds).padStart(2, '0')
+                    };
+
+                    Object.entries(values).forEach(([unit, str]) => {
+                        [0, 1].forEach(idx => {
+                            const card = document.querySelector(`.flip-card[data-unit="${unit}-${idx}"]`);
+                            if (!card) return;
+
+                            if (isInitial) {
+                                card.querySelector('.top span').textContent = str[idx];
+                                card.querySelector('.bottom span').textContent = str[idx];
+                            } 
+                            else flipDigit(card, str[idx]);
+                        });
+                    });
+
+                    if (diff === 0) clearInterval(timer);
+                }
+
+                updateCountdown(true);
+                const timer = setInterval(() => updateCountdown(false), 1000);
+            })();
         </script>
         <script src="https://lavorami.statuspage.io/embed/script.js"></script>
         <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="d8671f03-dd54-4364-93b3-38a10878e903" data-blockingmode="auto" type="text/javascript"></script>

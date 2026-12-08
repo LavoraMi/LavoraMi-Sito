@@ -993,3 +993,162 @@ body.light-mode #helpUs .btn-outline-light:focus {
     .wrap-icon-0, .wrap-icon-2 { left: -4%; }
     .wrap-icon-1, .wrap-icon-3 { right: -4%; }
 }
+
+.flip-countdown {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: clamp(8px, 2vw, 18px);
+    perspective: 1000px;
+}
+
+.flip-unit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.flip-digits {
+    display: flex;
+    gap: 6px;
+}
+
+.flip-separator {
+    font-family: 'Stack Sans Headline', sans-serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 800;
+    color: gray;
+    line-height: clamp(64px, 11vw, 92px);
+    user-select: none;
+}
+
+.flip-label {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+}
+
+.flip-card {
+    position: relative;
+    width: clamp(42px, 7.5vw, 62px);
+    height: clamp(64px, 11vw, 92px);
+    border-radius: 10px;
+    font-family: 'Stack Sans Headline', sans-serif;
+    font-size: clamp(2rem, 4.5vw, 3.2rem);
+    font-weight: 800;
+    line-height: clamp(64px, 11vw, 92px);
+    text-align: center;
+    color: #ffffff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.08);
+    user-select: none;
+}
+
+.flip-card .top,
+.flip-card .bottom,
+.flip-card .flap-top,
+.flip-card .flap-bottom {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    overflow: hidden;
+    background: #181818;
+    backface-visibility: hidden;
+}
+
+.flip-card .top,
+.flip-card .flap-top {
+    top: 0;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background: linear-gradient(180deg, #222222 0%, #161616 100%);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.8);
+}
+
+.flip-card .bottom,
+.flip-card .flap-bottom {
+    bottom: 0;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background: linear-gradient(180deg, #141414 0%, #1d1d1d 100%);
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.flip-card .top span,
+.flip-card .flap-top span {
+    display: block;
+    transform: translateY(0);
+}
+
+.flip-card .bottom span,
+.flip-card .flap-bottom span {
+    display: block;
+    transform: translateY(-50%);
+}
+
+.flip-card::before,
+.flip-card::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 4px;
+    height: 8px;
+    background: var(--accent);
+    transform: translateY(-50%);
+    z-index: 10;
+    border-radius: 2px;
+}
+.flip-card::before { left: 0; }
+.flip-card::after { right: 0; }
+
+/* Palette animate */
+.flip-card .flap-top {
+    z-index: 4;
+    transform-origin: bottom center;
+    animation: flipDownTop 0.3s ease-in forwards;
+}
+
+.flip-card .flap-bottom {
+    z-index: 5;
+    transform-origin: top center;
+    transform: rotateX(90deg);
+    animation: flipDownBottom 0.3s 0.3s ease-out forwards;
+}
+
+@keyframes flipDownTop {
+    0%   { transform: rotateX(0deg); filter: brightness(1); }
+    100% { transform: rotateX(-90deg); filter: brightness(0.6); }
+}
+
+@keyframes flipDownBottom {
+    0%   { transform: rotateX(90deg); filter: brightness(0.7); }
+    100% { transform: rotateX(0deg); filter: brightness(1); }
+}
+
+body.light-mode .flip-card {
+    color: #1a1a1a;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+
+body.light-mode .flip-card .top,
+body.light-mode .flip-card .flap-top {
+    background: linear-gradient(180deg, #ffffff 0%, #f1f3f5 100%);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+body.light-mode .flip-card .bottom,
+body.light-mode .flip-card .flap-bottom {
+    background: linear-gradient(180deg, #e9ecef 0%, #ffffff 100%);
+    border-top: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 480px) {
+    .flip-countdown { gap: 4px; }
+    .flip-digits { gap: 3px; }
+    .flip-card { width: 34px; height: 54px; line-height: 54px; font-size: 1.65rem; border-radius: 7px; }
+    .flip-separator { line-height: 54px; font-size: 1.4rem; }
+}
