@@ -962,3 +962,34 @@ body.light-mode #helpUs .btn-outline-light:focus {
     font-family: 'Inter', sans-serif !important;
     line-height: 1.2;
 }
+
+#wrapped {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.wrapped-decor {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.wrap-icon {
+    position: absolute;
+    height: auto;
+    user-select: none;
+    will-change: transform;
+}
+
+.wrap-icon-0 { width: clamp(100px, 15vw, 240px); top: 3%;  left: 5%; }
+.wrap-icon-1 { width: clamp(110px, 16vw, 260px); top: 8%;  right: 4%; }
+.wrap-icon-2 { width: clamp(120px, 17vw, 270px); top: 40%; left: 0; }
+.wrap-icon-3 { width: clamp(130px, 18vw, 290px); top: 50%; right: -1%; }
+
+@media (max-width: 768px) {
+    .wrap-icon { opacity: 0.6; }
+    .wrap-icon-0, .wrap-icon-2 { left: -4%; }
+    .wrap-icon-1, .wrap-icon-3 { right: -4%; }
+}
