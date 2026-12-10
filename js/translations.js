@@ -123,7 +123,9 @@ const i18n = {
         "wrapped.reloadHomeTitle": "Ricarica la Home",
         "wrapped.reloadHomeDesc": "Nella pagina <b>Home</b>, trascina verso il basso per ricaricare la pagina. Se non funziona, clicca sull'icona di \"Ricarica\" in alto a destra.",
         "wrapped.openSettingsTitle": "Apri le Impostazioni",
-        "wrapped.openSettingsDesc": "Potresti aver chiuso per sbaglio il Wrapped. Vai nelle <b>Impostazioni</b> per recuperarlo!"
+        "wrapped.openSettingsDesc": "Potresti aver chiuso per sbaglio il Wrapped. Vai nelle <b>Impostazioni</b> per recuperarlo!",
+
+        "dmca.text": "Protetto da DMCA"
     },
     en: {
         "nav.features": "Features",
@@ -249,7 +251,9 @@ const i18n = {
         "wrapped.reloadHomeTitle": "Refresh the Home page",
         "wrapped.reloadHomeDesc": "On the <b>Home</b> page, swipe down to refresh it. If that doesn't work, tap the \"Refresh\" icon in the top-right corner.",
         "wrapped.openSettingsTitle": "Open Settings",
-        "wrapped.openSettingsDesc": "You may have closed Wrapped by mistake. Go to <b>Settings</b> to get it back!"
+        "wrapped.openSettingsDesc": "You may have closed Wrapped by mistake. Go to <b>Settings</b> to get it back!",
+
+        "dmca.text": "DMCA Protected"
     }
 };
 
