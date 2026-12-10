@@ -108,7 +108,7 @@ const i18n = {
         "footer.privacy": "Privacy Policy",
         "footer.terms": "Termini di Servizio",
         "footer.status": "Stato dei Server",
-        "footer.copyright": "© 2026 LavoraMi Project. Tutti i diritti riservati.",
+        "footer.copyright": "© 2026 Andrea Filice. Tutti i diritti riservati.",
 
         "wrapped.desc": "Guarda il Wrapped di LavoraMi. Finisce il giorno <b>20 Dicembre alle ore 10:00 </b> (UTC+1).",
         "wrapped.watchBtn": "Guarda il Wrapped",
@@ -236,7 +236,7 @@ const i18n = {
         "footer.privacy": "Privacy Policy",
         "footer.terms": "Terms of Service",
         "footer.status": "Server Status",
-        "footer.copyright": "© 2026 LavoraMi Project. All rights reserved.",
+        "footer.copyright": "© 2026 Andrea Filice. All rights reserved.",
 
         "wrapped.desc": "Watch the LavoraMi Wrapped. Ends <b>20 December at 10.00 </b> (UTC+1).",
         "wrapped.watchBtn": "Watch the Wrapped",
