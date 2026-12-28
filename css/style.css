@@ -1152,3 +1152,8 @@ body.light-mode .flip-card .flap-bottom {
     .flip-card { width: 34px; height: 54px; line-height: 54px; font-size: 1.65rem; border-radius: 7px; }
     .flip-separator { line-height: 54px; font-size: 1.4rem; }
 }
+
+#privacyPolicyFooter:hover{cursor: pointer;}
+#privacyPolicyFooter:hover::after{cursor: default;}
+#TOSFooter:hover{cursor: pointer;}
+#TOSFooter:hover::after{cursor: default;}

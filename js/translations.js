@@ -278,3 +278,20 @@ langBtn.addEventListener('click', function () {
     
     applyTranslations(currentLang);
 });
+
+//*REDIRECT FOR LEGAL DOCUMENTS
+///In this section of the code, we get the langCode of the user and display the correct version of the Legal documents translated.
+
+function openPrivacyPolicy() {
+    if(currentLang == "it")
+        window.location.href = "/privacyPolicy"
+    else
+        window.location.href = "/en/privacyPolicy"
+}
+
+function openTermsOfService() {
+    if(currentLang == "it")
+        window.location.href = "/termsOfService"
+    else
+        window.location.href = "/en/termsOfService"
+}
