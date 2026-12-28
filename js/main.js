@@ -126,7 +126,7 @@ function updateLavoriCounter() {
     const element = document.getElementById('lavoriCounter');
     if (!element) return;
 
-    const numberSpan = el.querySelector('.lavori-number');
+    const numberSpan = element.querySelector('.lavori-number');
     numberSpan.textContent = '...';
 
     fetch('https://cdn.lavorami.it/lavoriAttuali.json')
