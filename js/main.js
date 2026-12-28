@@ -43,12 +43,11 @@ const isIOSorIPad = /iPhone|iPad|iPod/i.test(navigator.userAgent);
 const isModernIPad = navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
 const isMacDesktop = navigator.platform === 'MacIntel' && navigator.maxTouchPoints === 0;
 
-if (isIOSorIPad || isModernIPad || isMacDesktop) currentOS = "ios"; 
+if (isIOSorIPad || isModernIPad || isMacDesktop) 
+    currentOS = "ios"; 
 else currentOS = "Android";
 
 switchOS(currentOS);
-
-switchOS(currentOS)
 
 function switchOS(os) {
     const ios = document.getElementById('scroller-ios');
@@ -124,10 +123,12 @@ document.getElementById("accountButton").addEventListener("click", () => {window
 ///In this section we count all of our works into the cdn for the counter text
 
 function updateLavoriCounter() {
-    const el = document.getElementById('lavoriCounter');
-    if (!el) return;
+    const element = document.getElementById('lavoriCounter');
+    if (!element) return;
+
     const numberSpan = el.querySelector('.lavori-number');
     numberSpan.textContent = '...';
+
     fetch('https://cdn.lavorami.it/lavoriAttuali.json')
         .then(r => r.ok ? r.json() : Promise.reject('Errore HTTP'))
         .then(data => {
